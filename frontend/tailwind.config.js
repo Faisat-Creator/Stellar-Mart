@@ -1,0 +1,1 @@
+module.exports = { content: ['./src/**/*.{js,jsx,ts,tsx}'], theme: { extend: { colors: { stellar: { blue: '#0D47A1', light: '#1976D2', accent: '#00B0FF' } } } }, plugins: [] };
